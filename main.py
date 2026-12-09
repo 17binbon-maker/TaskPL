@@ -19,6 +19,7 @@ for item in numbers:
 for i in range(len(numbers)):
     print(numbers[i])
 '''
+'''
 import random
 n = int(input())
 m = int(input())
@@ -30,6 +31,12 @@ for i in range(n):
     matrix.append(row)
 for i in range(n):
     for j in range(m):
-        print(matrix[i][j], end=' ')
-        print()
+        print(matrix[i][j], end=' '
+'''
 
+name = "Aibek"
+age = 19
+gpa = 3.55
+#text = "My name is " + name + ". I am " + str(age) + " years old, My gpa is " + str(gpa) + "."
+text = "My name is {name}, I am {age} years old, My gpa is {gpa}"
+print(text)
